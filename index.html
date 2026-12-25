@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Annie Saavedra Philips 💜</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #3b0764 0%, #1b0736 52%, #0c031b 100%);
+      color: #faf5ff;
+      min-height: 100vh;
+      padding: 14px;
+    }
+    .container { max-width: 980px; margin: 0 auto; }
+    .nav {
+      display: flex; gap: 6px; overflow-x: auto; padding: 8px 10px;
+      border-radius: 999px; background: rgba(18, 6, 36, 0.94);
+      border: 1px solid #c084fc; margin-bottom: 16px;
+    }
+    .nav a {
+      color: #f3e8ff; text-decoration: none; font-size: 0.82rem;
+      padding: 6px 12px; border-radius: 999px; background: #7e22ce; white-space: nowrap;
+    }
+    header { text-align: center; padding: 20px 8px; }
+    h1 { font-size: 2.3rem; color: #f5d0fe; margin: 8px 0; }
+    .sub { color: #e9d5ff; line-height: 1.55; margin-bottom: 14px; }
+    .btn {
+      display: inline-block; background: #9333ea; color: #fff; border: none;
+      padding: 11px 18px; border-radius: 999px; font-weight: 700; cursor: pointer; margin: 4px;
+      text-decoration: none;
+    }
+    .btn-o {
+      display: inline-block; background: #2e1065; color: #f3e8ff; border: 1.5px solid #c084fc;
+      padding: 10px 16px; border-radius: 999px; cursor: pointer; margin: 4px;
+    }
+    .btn-hot {
+      display: inline-block; background: #701a75; color: #fae8ff; border: 1.5px solid #f0abfc;
+      padding: 10px 16px; border-radius: 999px; cursor: pointer; margin: 4px; font-weight: 700;
+    }
+    section { margin: 28px 0; }
+    h2 { text-align: center; color: #f3e8ff; font-size: 1.6rem; margin-bottom: 10px; }
+    .card {
+      background: rgba(46, 16, 101, 0.84); border: 1px solid #a855f7;
+      border-radius: 18px; padding: 16px;
+    }
+    .center { text-align: center; }
+    .msg { margin-top: 10px; color: #f5d0fe; font-weight: 700; line-height: 1.5; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(140px, 1fr)); gap: 12px; }
+    .photo { background: #faf5ff; color: #3b0764; padding: 8px; border-radius: 12px; text-align: center; }
+    .photo img { width: 100%; height: 155px; object-fit: cover; border-radius: 8px; display: block; }
+    .photo p { margin-top: 6px; font-weight: 700; font-size: 0.88rem; }
+    details {
+      background: #260b54; border: 1.5px solid #c084fc;
+      border-radius: 14px; padding: 14px; margin-top: 10px;
+    }
+    summary { cursor: pointer; font-weight: 700; color: #f5d0fe; }
+    .item { background: #140826; border: 1px solid #7e22ce; border-radius: 12px; padding: 12px; margin: 8px 0; }
+    input, textarea {
+      width: 100%; padding: 10px 12px; border-radius: 10px;
+      border: 1px solid #c084fc; background: #120624; color: #fff; margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="#fotos">Fotos</a>
+      <a href="#amor">Amor</a>
+      <a href="#picante">Coqueto 🔥</a>
+      <a href="#estrellas">Estrellas</a>
+      <a href="#juego">Juego</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#planes">Vales</a>
+      <a href="#carta">Carta</a>
+      <a href="#notas">Notas</a>
+    </nav>
+
+    <header>
+      <div class="btn-o">💜 Hermosa, única y especial ✨</div>
+      <h1>Annie Saavedra Philips</h1>
+      <p class="sub">
+        Eres linda de pies a cabeza, única en este mundo y mi persona favorita. Hice este rincón morado para consentirte 💜
+      </p>
+      <button class="btn" type="button" onclick="addLove()">Enviar 💜 (<span id="loves">0</span>)</button>
+      <a class="btn-o" href="#fotos">Ver fotos</a>
+    </header>
+
+    <section id="fotos">
+      <h2>Nuestras Fotos</h2>
+      <div class="grid">
+        <div class="photo"><img src="IMG_20261217_161659.jpg" alt="Foto 1"><p>Hermosa frente al espejo 💜</p></div>
+        <div class="photo"><img src="IMG_20261218_221014_165.jpg" alt="Foto 2"><p>Qué linda con esos lentes ✨</p></div>
+        <div class="photo"><img src="IMG_20261218_221016_271.jpg" alt="Foto 3"><p>Tan cerca de ti</p></div>
+        <div class="photo"><img src="IMG_20261218_222516_391.webp" alt="Foto 4"><p>Mi lugar favorito 💜</p></div>
+        <div class="photo"><img src="IMG_20261218_222731_554.jpg" alt="Foto 5"><p>Esa mirada me mata</p></div>
+        <div class="photo"><img src="IMG_20261218_222745_256.jpg" alt="Foto 6"><p>Recuerdo especial</p></div>
+        <div class="photo"><img src="IMG_20261221_021412.jpg" alt="Foto 7"><p>Única e inolvidable</p></div>
+        <div class="photo"><img src="Screenshot_20261219_000533.jpg" alt="Foto 8"><p>Risas que enamoran 💜</p></div>
+      </div>
+    </section>
+
+    <section id="amor">
+      <h2>Cosas de Amor para Ti</h2>
+      <div class="card center">
+        <p id="reason" class="sub">Toca y te digo por qué eres tan especial 💜</p>
+        <button class="btn" type="button" onclick="nextReason()">Siguiente razón</button>
+        <details style="text-align:left;">
+          <summary>Ver las 10 razones completas</summary>
+          <p class="msg" style="font-weight:400;">
+            1. Eres hermosa sin intentar serlo.<br>
+            2. Tu sonrisa ilumina cualquier día.<br>
+            3. Eres única y nadie se te compara.<br>
+            4. Esos lentes te quedan de película.<br>
+            5. Tu forma de ser me da paz.<br>
+            6. Eres súper linda cuando te ríes.<br>
+            7. Cada charla contigo vale oro.<br>
+            8. El morado parece hecho para ti.<br>
+            9. Me encanta presumirte en silencio.<br>
+            10. Porque simplemente eres Annie.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <section id="picante">
+      <h2>Rincón Coqueto 🔥💜</h2>
+      <div class="card center">
+        <p id="spicy" class="sub">Solo para ti... toca para sacar una frase atrevida</p>
+        <button class="btn-hot" type="button" onclick="nextSpicy()">🔥 Sacar frase picante</button>
+      </div>
+    </section>
+
+    <section id="estrellas">
+      <h2>Cielo de Deseos</h2>
+      <div class="card">
+        <details><summary>⭐ Estrella 1</summary><p class="msg">Que nunca te falten motivos para sentirte hermosa.</p></details>
+        <details><summary>⭐ Estrella 2</summary><p class="msg">Más noches moradas y miradas largas.</p></details>
+        <details><summary>⭐ Estrella 3</summary><p class="msg">Que sigas brillando como solo tú sabes.</p></details>
+        <details><summary>⭐ Estrella 4</summary><p class="msg">Un abrazo que no suelte rápido.</p></details>
+        <details><summary>⭐ Estrella 5</summary><p class="msg">Que todo lo lindo se quede contigo.</p></details>
+        <details><summary>⭐ Estrella 6</summary><p class="msg">Seguir escribiendo nuestra historia.</p></details>
+      </div>
+    </section>
+
+    <section id="juego">
+      <h2>Reto de Corazones</h2>
+      <div class="card center">
+        <p class="sub">Cada toque suma un latido: <strong id="pts">0</strong></p>
+        <button class="btn" type="button" onclick="addPt()">💜 ¡Atrápalo!</button>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>Quiz</h2>
+      <div class="card">
+        <div class="item">
+          <p><strong>1. ¿Cómo es Annie?</strong></p>
+          <button class="btn-o" type="button" onclick="qMsg('¡Exacto! Hermosa, única y especial 💜')">Hermosa, única y especial</button>
+          <button class="btn-o" type="button" onclick="qMsg('¡Eso también! Súper linda ✨')">Súper linda</button>
+        </div>
+        <div class="item">
+          <p><strong>2. ¿Qué me provoca cuando la veo?</strong></p>
+          <button class="btn-o" type="button" onclick="qMsg('Quedarme un buen rato mirándote 🔥💜')">Quedarme mirándote</button>
+          <button class="btn-o" type="button" onclick="qMsg('Abrazarte fuerte y no soltarte 💜')">Abrazarte fuerte</button>
+        </div>
+        <p id="q-out" class="msg center"></p>
+      </div>
+    </section>
+
+    <section id="planes">
+      <h2>Planes &amp; Vales</h2>
+      <div class="card center">
+        <button class="btn" type="button" onclick="pickPlan()">🎲 Sortear plan</button>
+        <p id="plan-out" class="msg"></p>
+        <div class="grid" style="margin-top:12px;">
+          <button class="btn-o" type="button" onclick="this.textContent='✅ Abrazo pegadito'">Abrazo pegadito</button>
+          <button class="btn-hot" type="button" onclick="this.textContent='✅ Beso en el cuello 🔥'">Beso en el cuello 🔥</button>
+          <button class="btn-o" type="button" onclick="this.textContent='✅ Noche de pelis'">Noche de pelis</button>
+          <button class="btn-hot" type="button" onclick="this.textContent='✅ Reto secreto 🔥'">Reto secreto 🔥</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="carta">
+      <h2>Carta para Ti</h2>
+      <div class="card">
+        <details open>
+          <summary>💌 Leer carta completa</summary>
+          <p class="sub" style="margin-top:10px;">
+            Annie, no te imaginas lo linda que eres y lo especial que se siente tenerte cerca. Eres única, tienes una luz que nadie más copia y me encantas en todos los sentidos. Gracias por cada momento, por tus risas y por hacer que todo sea más bonito contigo 💜
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <section id="notas">
+      <h2>Notas</h2>
+      <div class="card">
+        <input id="nt" placeholder="Título" />
+        <textarea id="nb" rows="2" placeholder="Escribe algo para los dos..."></textarea>
+        <button class="btn" type="button" onclick="saveNote()">Guardar nota</button>
+        <div id="nlist">
+  <div class="item">Para la chica mas linda del mundo : Espero que la pases bien en lima tqm cuidate y soy el ex número 1 vrd??</div>
+</div>
+
+      </div>
+    </section>
+
+    <section>
+      <div class="card center">
+        <h2>¿Seguimos sumando recuerdos?</h2>
+        <button class="btn" type="button" onclick="document.getElementById('yes-out').textContent='¡Sabía que dirías que sí! Eres mi favorita 💜✨'">¡Sí, claro! 💜</button>
+        <p id="yes-out" class="msg"></p>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    var cLove = 0, cPt = 0, rI = 0, sI = 0, pI = 0;
+    var reasons = [
+      'Eres hermosa y ni te das cuenta.',
+      'Eres única, no existe otra igual.',
+      'Eres tan especial que cambias mi día.',
+      'Eres linda por dentro y por fuera.'
+    ];
+    var spicy = [
+      'Me encanta cómo me miras cuando nadie está viendo 🔥',
+      'Si nos quedamos solos, el plan se pone bueno 💜🔥',
+      'Tienes esa vibra que provoca acercarse más de la cuenta',
+      'Un vale de "tú mandas hoy" suena peligroso y delicioso 🔥'
+    ];
+    var plans = [
+      'Caminar de la mano al atardecer 💜',
+      'Pelis pegaditos con snacks 🔥',
+      'Fotos nuevas con tus lentes ✨',
+      'Un postre y charla hasta tarde'
+    ];
+    function addLove() { cLove++; document.getElementById('loves').textContent = cLove; }
+    function addPt() { cPt++; document.getElementById('pts').textContent = cPt; }
+    function nextReason() { document.getElementById('reason').textContent = reasons[rI++ % reasons.length]; }
+    function nextSpicy() { document.getElementById('spicy').textContent = spicy[sI++ % spicy.length]; }
+    function qMsg(t) { document.getElementById('q-out').textContent = t; }
+    function pickPlan() { document.getElementById('plan-out').textContent = plans[pI++ % plans.length]; }
+    function saveNote() {
+      var t = document.getElementById('nt').value, b = document.getElementById('nb').value;
+      if (!b) return;
+      var d = document.createElement('div'); d.className = 'item'; d.textContent = (t ? t + ': ' : '') + b;
+      document.getElementById('nlist').prepend(d);
+      document.getElementById('nt').value = ''; document.getElementById('nb').value = '';
+    }
+  </script>
+</body>
+</html>
